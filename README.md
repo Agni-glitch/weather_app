@@ -21,7 +21,7 @@ A modern, responsive weather application built with React and Vite, featuring re
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/weather_app.git
+git clone https://github.com/Agni-glitch/weather_app.git
 cd weather_app
 ```
 
